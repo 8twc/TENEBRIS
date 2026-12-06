@@ -29,9 +29,6 @@ post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
     affect Roblox Studio. [Learn more][devforum-fflags]
 - Global Basic Settings editor
   - Ability to increase frame rate cap, toggle quality levels and more
-- Fishstrap's own game invites
-  - Try it out now — this link will lead you to Crossroads (don't turn left!):
-    <https://www.fishstrap.app/v1/joingame?placeId=1818>
 - Cache cleaner, channel switcher and many more
 
 ## Special thanks
