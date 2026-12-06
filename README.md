@@ -1,6 +1,5 @@
 > [!CAUTION]
-> The only official places to download Fishstrap are this GitHub repository and
-> our website <https://www.fishstrap.app>. Any other websites offering downloads
+> The only official places to download Tenebris are this GitHub repository, Any websites offering downloads
 > or claiming to be us are not controlled by us, do not download from them.
 
 <div align="center">
