@@ -4,6 +4,8 @@
 
 <div align="center">
 
+![][logo]
+
 </div>
 
 Tenebris is a custom bootstrapper for Roblox based on
