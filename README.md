@@ -2,6 +2,11 @@
 > The only official places to download Tenebris are this GitHub repository, Any websites offering downloads
 > or claiming to be us are not controlled by us, do not download from them.
 
+> [!NOTE]
+> Tenebris is an application for **Windows 10 and above.** For other operating
+> systems, such as Mac OS and various Linux distributions, you can try
+> [AppleBlox][appleblox] and [Sober][sober] respectively.
+
 <div align="center">
 
 ![][logo]
@@ -14,11 +19,6 @@ to enhance your experience.
 
 If you found any bugs, please [open an issue here][repo-new-issue] or make a new
 post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
-
-> [!NOTE]
-> Tenebris is an application for **Windows 10 and above.** For other operating
-> systems, such as Mac OS and various Linux distributions, you can try
-> [AppleBlox][appleblox] and [Sober][sober] respectively.
 
 ## Features
 
