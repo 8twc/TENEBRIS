@@ -4,7 +4,7 @@
 
 <div align="center">
 
-![][tenebris-logo.webp]
+
 
 ![][badge-license]
 ![][badge-actions]
