@@ -62,7 +62,7 @@ https://github.com/8twc/TENEBRIS/blob/main/Images/tenebris-logo.webp
 
 [discord-invite]: https://discord.gg/SRs5zb9BJd
 
-[bloxstrap]: https://bloxstraplabs.com
+[Fishstrap]: https://www.fishstrap.app
 [appleblox]: https://github.com/AppleBlox/appleblox
 [sober]:     https://sober.vinegarhq.org
 [rovalra]:   https://www.rovalra.com
