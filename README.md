@@ -18,7 +18,7 @@ Tenebris is a custom bootstrapper for Roblox based on
 to enhance your experience.
 
 If you found any bugs, please [open an issue here][repo-new-issue] or make a new
-post in [our Discord server][discord-invite]'s `#support-and-bugs` channel.
+post in [our Discord server][discord-invite]'s `#bugs` channel.
 
 ## Features
 
