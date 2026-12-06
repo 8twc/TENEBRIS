@@ -19,7 +19,7 @@
     
   <ItemGroup>
     <Resource Include="Bloxstrap.ico" />
-    <Resource Include="Images\tenebris-logo.webp" />
+    <Resource Include="Images\tenebris-logo.png" />
     <Resource Include="Resources\BootstrapperStyles\TerminalDialog\Powershell.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\PlayerLogo.png" />
     <Resource Include="Resources\BootstrapperStyles\TwentyFiveDialog\Roblox.png" />
