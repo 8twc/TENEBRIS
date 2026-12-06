@@ -58,7 +58,7 @@ https://github.com/8twc/TENEBRIS/blob/main/Images/tenebris-logo.webp
 [badge-stars]:     
 
 [repo-latest]:    https://github.com/8twc/TENEBRIS/releases
-[repo-new-issue]: https://github.com/fishstrap/fishstrap/issues/new/choose
+[repo-new-issue]: https://github.com/8twc/TENEBRIS/issues
 
 [discord-invite]: https://discord.gg/SRs5zb9BJd
 
