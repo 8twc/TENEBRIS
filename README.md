@@ -57,7 +57,7 @@ https://github.com/8twc/TENEBRIS/blob/main/Images/tenebris-logo.webp
 [repo-latest]:    https://github.com/8twc/TENEBRIS/releases
 [repo-new-issue]: https://github.com/8twc/TENEBRIS/issues
 
-[discord-invite]: https://discord.gg/SRs5zb9BJd
+[discord-invite]: https://discord.gg/JTpYmP2p5s
 
 [Fishstrap]: https://www.fishstrap.app
 [appleblox]: https://github.com/AppleBlox/appleblox
