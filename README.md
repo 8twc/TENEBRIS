@@ -4,15 +4,6 @@
 
 <div align="center">
 
-![][logo]
-
-![][badge-license]
-![][badge-actions]
-![][badge-downloads]
-[![][badge-latest]][repo-latest]
-[![][badge-discord]][discord-invite]
-![][badge-stars]
-
 </div>
 
 Tenebris is a custom bootstrapper for Roblox based on
